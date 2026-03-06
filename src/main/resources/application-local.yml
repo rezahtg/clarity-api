@@ -1,0 +1,33 @@
+# ============================================================
+# Clarity – Local Development Profile
+# ============================================================
+
+spring:
+  # ── DataSource (Docker PostgreSQL) ─────────────────────────
+  datasource:
+    url: jdbc:postgresql://localhost:5430/clarity_db
+    username: clarity
+    password: clarity_local
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 2
+
+  # ── Redis (Docker) ─────────────────────────────────────────
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+  # ── JPA (show SQL in dev for debugging) ────────────────────
+  jpa:
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+# ── Logging ────────────────────────────────────────────────
+logging:
+  level:
+    com.clarity: DEBUG
+    org.hibernate.SQL: DEBUG
+    org.flywaydb: INFO

@@ -1,0 +1,46 @@
+# ============================================================
+# Clarity – Git Ignore
+# ============================================================
+
+# --- Java / Maven ---
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+*.class
+*.jar
+*.war
+*.ear
+
+# --- IDE ---
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.project
+.classpath
+*.swp
+*.swo
+*~
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Node / Frontend ---
+# (Frontend moved to separate repo: clarity-ui)
+
+# --- Environment ---
+.env.local
+.env.*.local
+!.env
+
+# --- Docker ---
+docker-data/
+
+# --- Logs ---
+*.log
+logs/

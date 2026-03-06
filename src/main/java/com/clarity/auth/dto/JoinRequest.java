@@ -1,0 +1,13 @@
+package com.clarity.auth.dto;
+
+import jakarta.validation.constraints.Email;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.Size;
+
+/** Request payload for {@code POST /auth/join} — accepting an invite. */
+public record JoinRequest(
+        @NotBlank String inviteToken,
+        @NotBlank @Email String email,
+        @NotBlank @Size(min = 8, max = 100) String password,
+        @NotBlank @Size(max = 100) String displayName) {
+}
