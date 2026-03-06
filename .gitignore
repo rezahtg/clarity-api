@@ -34,9 +34,9 @@ desktop.ini
 # (Frontend moved to separate repo: clarity-ui)
 
 # --- Environment ---
+.env
 .env.local
 .env.*.local
-!.env
 
 # --- Docker ---
 docker-data/
